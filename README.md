@@ -12,7 +12,7 @@ AI Applications, Hansung University
 
 #### Awards
 
-- **Grand Prize** (1st / 40 teams) · Seoul Night Economy Hackathon, [NightLog](https://github.com/donghee-ai/NightLog) (SBA, 2026)
+- **Grand Prize** (1st of 437 teams) · Seoul Night Economy Hackathon, [NightLog](https://github.com/donghee-ai/NightLog) (SBA, 2026)
 - **Grand Prize** · ICT INNOHACK 2026, Shop Together (Busan, 2026)
 - **Special Award** (5th / 26 teams) · Industry-Academia Joint Research Showcase, ShoeDINO with Mendii (Hansung Univ., 2026)
 
