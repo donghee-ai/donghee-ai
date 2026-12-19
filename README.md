@@ -1,8 +1,7 @@
 ## DongHee Kim 김동희
 
-Physical AI · Edge AI · Robotics  
-AI Applications, Hansung University
-
+**Physical AI · Edge AI · Robotics**  
+AI Applications, Hansung University  
 [donghee.org](https://donghee.org) · [danny20049090@gmail.com](mailto:danny20049090@gmail.com)
 
 #### Now
@@ -12,9 +11,12 @@ AI Applications, Hansung University
 
 #### Awards
 
-- **Grand Prize** (1st of 437 teams) · Seoul Night Economy Hackathon, [NightLog](https://github.com/donghee-ai/NightLog) (SBA, 2026)
-- **Grand Prize** (1st of 22 teams) · ICT INNOHACK 2026, Shop Together (Busan, 2026)
-- **Special Award** (5th of 26 teams) · Industry-Academia Joint Research Showcase, ShoeDINO with Mendii (Hansung Univ., 2026)
+- **Grand Prize** · 1st of 437 teams — Seoul Night Economy Hackathon  
+  [NightLog](https://github.com/donghee-ai/NightLog) · SBA · 2026
+- **Grand Prize** · 1st of 22 teams — ICT INNOHACK 2026  
+  Shop Together · Busan · 2026
+- **Special Award** · 5th of 26 teams — Industry-Academia Joint Research Showcase  
+  ShoeDINO with Mendii · Hansung Univ. · 2026
 
 #### Stack
 
